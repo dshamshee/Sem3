@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Contacts>
+  <Contact>
+    <Name>John Doe</Name>
+    <Email>john@example.com</Email>
+  </Contact>
+  <Contact>
+    <Name>Jane Smith</Name>
+    <Email>jane@example.com</Email>
+  </Contact>
+  <Contact>
+    <Name>Danish</Name>
+    <Email>danish@gmail.com</Email>
+  </Contact>
+</Contacts>

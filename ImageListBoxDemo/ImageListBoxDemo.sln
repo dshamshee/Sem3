@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageListBoxDemo", "ImageListBoxDemo\ImageListBoxDemo.csproj", "{EEDF6715-4F2F-4ECF-8393-1ED9774E433B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEDF6715-4F2F-4ECF-8393-1ED9774E433B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEDF6715-4F2F-4ECF-8393-1ED9774E433B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEDF6715-4F2F-4ECF-8393-1ED9774E433B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEDF6715-4F2F-4ECF-8393-1ED9774E433B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4C245407-1712-4213-964F-5C622F769F09}
+	EndGlobalSection
+EndGlobal

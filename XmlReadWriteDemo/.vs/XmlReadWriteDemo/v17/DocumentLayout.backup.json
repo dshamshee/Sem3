@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danis\\Downloads\\Sem 3\\XmlReadWriteDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A42D9A0C-4325-4912-BE92-05392734EB8C}|XmlReadWriteDemo\\XmlReadWriteDemo.csproj|c:\\users\\danis\\downloads\\sem 3\\xmlreadwritedemo\\xmlreadwritedemo\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A42D9A0C-4325-4912-BE92-05392734EB8C}|XmlReadWriteDemo\\XmlReadWriteDemo.csproj|solutionrelative:xmlreadwritedemo\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A42D9A0C-4325-4912-BE92-05392734EB8C}|XmlReadWriteDemo\\XmlReadWriteDemo.csproj|c:\\users\\danis\\downloads\\sem 3\\xmlreadwritedemo\\xmlreadwritedemo\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A42D9A0C-4325-4912-BE92-05392734EB8C}|XmlReadWriteDemo\\XmlReadWriteDemo.csproj|solutionrelative:xmlreadwritedemo\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A42D9A0C-4325-4912-BE92-05392734EB8C}|XmlReadWriteDemo\\XmlReadWriteDemo.csproj|c:\\users\\danis\\downloads\\sem 3\\xmlreadwritedemo\\xmlreadwritedemo\\app_data\\contacts.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A42D9A0C-4325-4912-BE92-05392734EB8C}|XmlReadWriteDemo\\XmlReadWriteDemo.csproj|solutionrelative:xmlreadwritedemo\\app_data\\contacts.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\danis\\Downloads\\Sem 3\\XmlReadWriteDemo\\XmlReadWriteDemo\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "XmlReadWriteDemo\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\danis\\Downloads\\Sem 3\\XmlReadWriteDemo\\XmlReadWriteDemo\\Default.aspx.cs*",
+              "RelativeToolTip": "XmlReadWriteDemo\\Default.aspx.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:31:43.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\danis\\Downloads\\Sem 3\\XmlReadWriteDemo\\XmlReadWriteDemo\\Default.aspx",
+              "RelativeDocumentMoniker": "XmlReadWriteDemo\\Default.aspx",
+              "ToolTip": "C:\\Users\\danis\\Downloads\\Sem 3\\XmlReadWriteDemo\\XmlReadWriteDemo\\Default.aspx*",
+              "RelativeToolTip": "XmlReadWriteDemo\\Default.aspx*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-14T19:31:23.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contacts.xml",
+              "DocumentMoniker": "C:\\Users\\danis\\Downloads\\Sem 3\\XmlReadWriteDemo\\XmlReadWriteDemo\\App_Data\\Contacts.xml",
+              "RelativeDocumentMoniker": "XmlReadWriteDemo\\App_Data\\Contacts.xml",
+              "ToolTip": "C:\\Users\\danis\\Downloads\\Sem 3\\XmlReadWriteDemo\\XmlReadWriteDemo\\App_Data\\Contacts.xml*",
+              "RelativeToolTip": "XmlReadWriteDemo\\App_Data\\Contacts.xml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-14T19:31:00.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

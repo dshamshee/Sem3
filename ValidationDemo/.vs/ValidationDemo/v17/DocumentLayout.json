@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danis\\Downloads\\Sem 3\\ValidationDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98BC58A0-DC78-4010-9E14-92CAF9C8B635}|ValidationDemo\\ValidationDemo.csproj|c:\\users\\danis\\downloads\\sem 3\\validationdemo\\validationdemo\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98BC58A0-DC78-4010-9E14-92CAF9C8B635}|ValidationDemo\\ValidationDemo.csproj|solutionrelative:validationdemo\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98BC58A0-DC78-4010-9E14-92CAF9C8B635}|ValidationDemo\\ValidationDemo.csproj|c:\\users\\danis\\downloads\\sem 3\\validationdemo\\validationdemo\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{98BC58A0-DC78-4010-9E14-92CAF9C8B635}|ValidationDemo\\ValidationDemo.csproj|solutionrelative:validationdemo\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\danis\\Downloads\\Sem 3\\ValidationDemo\\ValidationDemo\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "ValidationDemo\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\danis\\Downloads\\Sem 3\\ValidationDemo\\ValidationDemo\\Default.aspx.cs",
+              "RelativeToolTip": "ValidationDemo\\Default.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T15:26:31.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\danis\\Downloads\\Sem 3\\ValidationDemo\\ValidationDemo\\Default.aspx",
+              "RelativeDocumentMoniker": "ValidationDemo\\Default.aspx",
+              "ToolTip": "C:\\Users\\danis\\Downloads\\Sem 3\\ValidationDemo\\ValidationDemo\\Default.aspx",
+              "RelativeToolTip": "ValidationDemo\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-14T15:26:04.654Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

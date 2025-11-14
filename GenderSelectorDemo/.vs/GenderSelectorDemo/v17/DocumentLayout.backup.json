@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danis\\Downloads\\Sem 3\\GenderSelectorDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBA38D2-BDA8-4ADE-9998-0ABC8CC3DC92}|GenderSelectorDemo\\GenderSelectorDemo.csproj|c:\\users\\danis\\downloads\\sem 3\\genderselectordemo\\genderselectordemo\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CBA38D2-BDA8-4ADE-9998-0ABC8CC3DC92}|GenderSelectorDemo\\GenderSelectorDemo.csproj|solutionrelative:genderselectordemo\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBA38D2-BDA8-4ADE-9998-0ABC8CC3DC92}|GenderSelectorDemo\\GenderSelectorDemo.csproj|c:\\users\\danis\\downloads\\sem 3\\genderselectordemo\\genderselectordemo\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CBA38D2-BDA8-4ADE-9998-0ABC8CC3DC92}|GenderSelectorDemo\\GenderSelectorDemo.csproj|solutionrelative:genderselectordemo\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\danis\\Downloads\\Sem 3\\GenderSelectorDemo\\GenderSelectorDemo\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "GenderSelectorDemo\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\danis\\Downloads\\Sem 3\\GenderSelectorDemo\\GenderSelectorDemo\\Default.aspx.cs*",
+              "RelativeToolTip": "GenderSelectorDemo\\Default.aspx.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T15:06:50.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\danis\\Downloads\\Sem 3\\GenderSelectorDemo\\GenderSelectorDemo\\Default.aspx",
+              "RelativeDocumentMoniker": "GenderSelectorDemo\\Default.aspx",
+              "ToolTip": "C:\\Users\\danis\\Downloads\\Sem 3\\GenderSelectorDemo\\GenderSelectorDemo\\Default.aspx*",
+              "RelativeToolTip": "GenderSelectorDemo\\Default.aspx*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-14T15:06:32.819Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
